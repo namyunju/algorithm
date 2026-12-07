@@ -1,0 +1,22 @@
+/AGENTS.md
+
+# IDE
+.idea/
+.vscode/
+
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+*.class
+a.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# OS
+.DS_Store
+Thumbs.db
